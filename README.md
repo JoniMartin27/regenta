@@ -13,6 +13,8 @@ Gobierna, dirige y audita una flota de agentes de IA como tu equipo de ingenier�
 
 Sitio estático (HTML + CSS + JS, sin build) de la landing page de **Regenta**. Se sirve con GitHub Pages desde la raíz de `main`.
 
+> Este repo (`JoniMartin27/regenta`) es **solo la landing pública**. El producto en sí vive en el repo privado **`JoniMartin27/regenta-app`**.
+
 ## Estructura
 
 ```
@@ -20,7 +22,9 @@ regenta-landing/
 ├── index.html      Markup de la landing (una sola página)
 ├── styles.css      Design system — navy + neón violeta/cian/ámbar, glass, animaciones
 ├── main.js         Interacciones — nav scroll, menú móvil, reveal, tabs, copiar, contadores
+├── i18n.js         Internacionalización ES/EN con autodetección de idioma
 ├── favicon.svg     Monograma R en gradiente
+├── .nojekyll       Desactiva el procesado Jekyll en GitHub Pages
 └── assets/
     ├── og.png      Imagen Open Graph (1200×630)
     ├── fleet.png   Captura — organigrama de la flota
