@@ -140,6 +140,7 @@
       'foot.col2': 'Recursos', 'foot.l_qs': 'Quick start',
       'foot.base': '© 2026 Jonathan Martín · Licencia <strong>PolyForm Noncommercial 1.0.0</strong>',
       'foot.made': 'Hecho para gobernar flotas de agentes.',
+      'foot.fervon': 'Parte de Fervon',
     },
 
     en: {
@@ -277,6 +278,7 @@
       'foot.col2': 'Resources', 'foot.l_qs': 'Quick start',
       'foot.base': '© 2026 Jonathan Martín · <strong>PolyForm Noncommercial 1.0.0</strong> license',
       'foot.made': 'Built to command agent fleets.',
+      'foot.fervon': 'Forged red-hot · part of Fervon',
     },
   };
 
