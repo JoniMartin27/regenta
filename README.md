@@ -50,4 +50,6 @@ GitHub Pages está configurado con origen **`main` / root**. Cada push a `main` 
 
 ---
 
+Parte de **[Fervon](https://fervon.dev)** — el estudio de software autónomo de Jonathan Martín. Ver [Regenta en Fervon](https://fervon.dev/regenta/).
+
 © 2026 Jonathan Martín · Marca y contenido de **Regenta**.
