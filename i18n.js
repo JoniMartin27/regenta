@@ -141,6 +141,7 @@
       'foot.base': '© 2026 Jonathan Martín · Licencia <strong>PolyForm Noncommercial 1.0.0</strong>',
       'foot.made': 'Hecho para gobernar flotas de agentes.',
       'foot.fervon': 'Parte de Fervon',
+      'foot.oficial': 'Página oficial en fervon.dev',
     },
 
     en: {
@@ -279,6 +280,7 @@
       'foot.base': '© 2026 Jonathan Martín · <strong>PolyForm Noncommercial 1.0.0</strong> license',
       'foot.made': 'Built to command agent fleets.',
       'foot.fervon': 'Forged red-hot · part of Fervon',
+      'foot.oficial': 'Official page on fervon.dev',
     },
   };
 

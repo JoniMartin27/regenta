@@ -7,14 +7,20 @@
   <meta name="description" content="Regenta es el command center para dirigir una flota de agentes de IA con la disciplina de un equipo de ingeniería: orquesta, audita y mantén control total. No es magia. Es control." />
   <meta name="theme-color" content="#0E0B0A" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-  <link rel="canonical" href="https://jonimartin27.github.io/regenta/" />
+  <!-- La página canónica de Regenta es la de fervon.dev: esta y aquella son la
+       misma landing (41% de texto idéntico, medido el 2026-08-20) y, mientras
+       cada una se declaraba canónica de sí misma, competían entre ellas. Google
+       se quedaba con una: fervon.dev/regenta/ llevaba desde el 22 de junio
+       rastreada y sin indexar. Con esto, esta cede su señal a aquella en vez de
+       disputársela. -->
+  <link rel="canonical" href="https://fervon.dev/regenta/" />
 
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Regenta — Gobierna tu flota de agentes de IA" />
   <meta property="og:description" content="El command center para dirigir agentes de IA con control total: orquesta, audita y delega sin perder el mando. No es magia. Es control." />
   <meta property="og:image" content="https://jonimartin27.github.io/regenta/assets/og.svg" />
-  <meta property="og:url" content="https://jonimartin27.github.io/regenta/" />
+  <meta property="og:url" content="https://fervon.dev/regenta/" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Regenta — Gobierna tu flota de agentes de IA" />
   <meta name="twitter:description" content="El command center para dirigir agentes de IA con control total. No es magia. Es control." />
@@ -576,6 +582,10 @@ npm run start:all</code></pre>
     <div class="container footer__base">
       <span data-i18n="foot.base">© 2026 Jonathan Martín · Licencia <strong>PolyForm Noncommercial 1.0.0</strong></span>
       <span class="footer__made"><a href="https://fervon.dev" target="_blank" rel="noopener" data-i18n="foot.fervon">Parte de Fervon</a></span>
+      <!-- Enlace a la página canónica. Un rel=canonical entre dominios es una
+           sugerencia, no una orden: un enlace desde el duplicado hacia la
+           canónica es lo que la refuerza. -->
+      <span class="footer__made"><a href="https://fervon.dev/regenta/" rel="noopener" data-i18n="foot.oficial">Página oficial en fervon.dev</a></span>
     </div>
   </footer>
 
